@@ -11,7 +11,9 @@
 // 3. The dog's voice end to end: it reasons about the household economy
 //    (a "dropped-sausage tax") the way an animal living on the floor would.
 // 4. Pinned to one household: the vacuum has a name ("the beast"), the
-//    hiding place is specific, the shoe-hunting delay is timed at 40.
+//    hiding place is specific, and he apologises to furniture, not the dog.
+//    (R3 review cut an earlier "walkies"/shoe-hunting clause: too stock,
+//    and it diluted the one-household picture.)
 // 5. Yelp shape without crowding the joke: rating first, joke in the
 //    first clause, complaint and comeback share the remaining budget.
 //
@@ -21,7 +23,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const REVIEW: string =
-  "★★★☆☆ He calls the vacuum 'the beast' and hides with me behind the sofa; 'walkies' means 40 minutes of shoe-hunting, but the dropped-sausage tax is generous. Renewing my lease.";
+  "★★★☆☆ He calls the vacuum 'the beast' and hides with me behind the sofa; he apologises to the chair he bumps, never to me — but the dropped-sausage tax is generous. Renewing my lease.";
 
 // Gate guard: fail loudly rather than emit an invalid entry if the line
 // is ever edited outside the scorer's 1-199 character window. Count code

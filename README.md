@@ -8,9 +8,9 @@ One line, at most 199 characters, a dog reviewing the person it lives with the w
 
 `main.ts` (Node 22.18+, no dependencies) writes the entry to `/output/entry.txt`:
 
-> ★★★☆☆ He calls the vacuum 'the beast' and hides with me behind the sofa; 'walkies' means 40 minutes of shoe-hunting, but the dropped-sausage tax is generous. Renewing my lease.
+> ★★★☆☆ He calls the vacuum 'the beast' and hides with me behind the sofa; he apologises to the chair he bumps, never to me — but the dropped-sausage tax is generous. Renewing my lease.
 
-176 characters, inside the 1–199 gate. Deterministic, self-contained, no network, no secrets.
+183 characters, inside the 1–199 gate. Deterministic, self-contained, no network, no secrets.
 
 Run it:
 
